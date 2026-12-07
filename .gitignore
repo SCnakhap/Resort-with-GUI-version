@@ -1,4 +1,5 @@
 *.class
+*.dat
 *.iml
 .idea/
 out/
